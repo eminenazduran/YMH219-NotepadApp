@@ -38,6 +38,7 @@ project.fragment.lock.json
 artifacts/
 
 # Çalışma zamanı geçici / yedek veri dosyaları
+**/notlar.json
 *.bak
 *.tmp
 Thumbs.db

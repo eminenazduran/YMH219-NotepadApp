@@ -9,7 +9,7 @@ Nesne Tabanlı Programlama (**YMH 219**) dersi kapsamında geliştirilmiş, notl
 | Bilgi | Değer |
 | :--- | :--- |
 | **Adı Soyadı** | Emine Naz Duran |
-| **Öğrenci Numarası** | *[Öğrenci Numaranızı Buraya Yazınız]* |
+| **Öğrenci Numarası** | 235541093 |
 | **Ders** | Nesne Tabanlı Programlama (YMH 219) |
 | **Depo Adı** | `YMH219-NotepadApp` |
 
@@ -80,7 +80,7 @@ YMH219-NotepadApp/
 ### Seçenek 1: Visual Studio ile Çalıştırma
 1. Depoyu bilgisayarınıza klonlayın:
    ```bash
-   git clone https://github.com/<kullanici-adi>/YMH219-NotepadApp.git
+   git clone https://github.com/eminenazduran/YMH219-NotepadApp.git
    ```
 2. Klasör içerisindeki **`YMH219-NotepadApp.sln`** çözüm dosyasını **Visual Studio** ile açın.
 3. Üst araç çubuğundan **Başlat (Start)** butonuna tıklayın veya **`F5`** tuşuna basın.
@@ -113,4 +113,3 @@ YMH219-NotepadApp/
 - **İşletim Sistemi Bağımlılığı:** Uygulama **Windows Forms** altyapısı üzerine inşa edildiği için yalnızca Windows işletim sistemlerinde çalışmaktadır.
 - **Veri Saklama Konumu:** Varsayılan olarak tüm notlar uygulamanın çalıştığı dizindeki (`AppDomain.CurrentDomain.BaseDirectory`) `notlar.json` dosyasında saklanır. Menü üzerinden (`Dosya -> Kayıt Dosyası Konumunu Aç`) bu klasöre doğrudan erişilebilir veya farklı bir konuma JSON yedeği alınabilir.
 - **Düz Metin (`.txt`) Dışa Aktarma:** `.txt` formatı yapısı gereği yazı rengi veya kalınlık gibi RTF biçimlendirmelerini barındırmaz; dışa aktarılan `.txt` dosyalarında notun başlığı, kategorisi, etiketleri, tarih bilgileri ve düz metin içeriği düzenli bir şablonla yer alır. Zengin metin biçimlendirmeleri ise uygulamanın kendi `notlar.json` kayıt dosyasında eksiksiz korunur.
-- **Gelecek Geliştirme Fikirleri:** İlerleyen sürümlerde karanlık tema (Dark Mode) desteği, PDF formatında dışa aktarma ve notlar için hatırlatıcı bildirim özelliği eklenebilir.
