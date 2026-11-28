@@ -1,3 +1,5 @@
+#nullable enable
+
 namespace NotepadApp.Forms;
 
 partial class MainForm
